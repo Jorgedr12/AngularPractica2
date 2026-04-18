@@ -1,0 +1,22 @@
+<div class="relative max-w-xl mx-auto aspect-[1.6/1] bg-white border border-gray-100 rounded-lg shadow-xl overflow-hidden p-8">
+    <img src="assets/profile.jpg" alt="Foto de Perfil" class="w-38 h-38 border-4 border-white shadow-md">
+    
+    <div class="absolute top-[18%] left-[50%] text-left">
+        <h1 class="text-4xl font-normal text-gray-900 tracking-tight">{{info.nombre}}</h1>
+    </div>
+
+    <div class="absolute top-[40%] left-[50%] text-left space-y-1.5 text-xl text-gray-800">
+        <p class="font-light">Edad: {{info.edad}} años</p>
+    </div>
+
+    <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+        <div class="text-[10px] text-gray-600 bg-white/60 px-2 py-1 rounded font-bold">
+            <span class="text-xl">Likes: {{info.likes}}</span>
+        </div>
+
+        <button (click)="darLike(info)"
+            class="text-xm bg-[#2a2f33] hover:bg-[#1c1f23] text-white font-sans px-3 py-1 rounded-full transition duration-150 flex items-center gap-1 active:scale-95">
+            Dar Like
+        </button>
+    </div>
+</div>

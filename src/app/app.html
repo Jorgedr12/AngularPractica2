@@ -1,0 +1,18 @@
+<main class="min-h-screen bg-gray-100 py-12 px-4">
+  <header class="max-w-4xl mx-auto text-center mb-12">
+    <h1 class="text-4xl font-extrabold text-gray-900 sm:text-5xl">
+      Panel de Miembros
+    </h1>
+  </header>
+
+  <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+    @for (miembro of miembros; track miembro.id) {
+      <app-tarjeta [info]="miembro"></app-tarjeta>
+    } @empty {
+      <p>No hay miembros para mostrar.</p>
+    }
+
+  </div>
+</main>
+
+<router-outlet />
